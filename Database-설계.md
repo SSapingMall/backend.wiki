@@ -19,4 +19,4 @@
 프로젝트의 ERD는 다음과 같습니다.
 
 
-https://www.erdcloud.com/d/CjkGcnaiYDyTFjDYK
+[ERD](https://www.erdcloud.com/d/H4DCMtdBs5XcqTwj8)
